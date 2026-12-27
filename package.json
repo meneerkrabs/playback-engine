@@ -1,0 +1,13 @@
+{
+  "name": "@meneerkrabs/playback-engine",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "files": ["web"],
+  "exports": {
+    "./audio": "./web/audioPreferences.ts",
+    "./buffer": "./web/bufferPolicy.ts"
+  },
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "engines": { "node": ">=22.18.0" }
+}

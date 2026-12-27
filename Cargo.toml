@@ -1,0 +1,7 @@
+[package]
+name = "playback-engine"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Audio roster selection and timed-text alignment"
+include = ["src/**", "tests/*.rs", "LICENSE", "README.md"]
